@@ -126,3 +126,7 @@ ol,ul{list-style:none}
 
 /* qa-mono */
 .list__h.mono{font-family:"IBM Plex Sans Arabic", system-ui, sans-serif!important}
+
+/* typography override (moved out of the font stylesheet) */
+.hero__h{letter-spacing:normal!important}
+.list__h.mono{letter-spacing:normal!important}
