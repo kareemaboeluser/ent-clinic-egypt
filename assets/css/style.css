@@ -123,3 +123,6 @@ ol,ul{list-style:none}
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .reveal{opacity:1;transform:none}
 }
+
+/* qa-mono */
+.list__h.mono{font-family:"IBM Plex Sans Arabic", system-ui, sans-serif!important}
